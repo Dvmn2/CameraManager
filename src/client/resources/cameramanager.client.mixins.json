@@ -4,7 +4,7 @@
   "package": "net.dvmn2.cameramanager.client.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "ShakeMixin"
+    "CameraMixin"
   ],
   "injectors": {
     "defaultRequire": 1

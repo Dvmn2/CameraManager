@@ -1,0 +1,9 @@
+{
+  "cameramanager.enabled": "Тряска камеры включена.",
+  "cameramanager.disabled": "Тряска камеры отключена. Активные тряски остановлены.",
+  "cameramanager.status": "Тряска камеры: %s | интенсивность: %s%% | сниженное движение: %s",
+  "cameramanager.state_on": "вкл",
+  "cameramanager.state_off": "выкл",
+  "cameramanager.intensity_set": "Интенсивность тряски камеры: %s%%.",
+  "cameramanager.reduce_motion_set": "Сниженное движение: %s."
+}

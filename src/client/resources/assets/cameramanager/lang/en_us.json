@@ -1,0 +1,9 @@
+{
+  "cameramanager.enabled": "Camera shake enabled.",
+  "cameramanager.disabled": "Camera shake disabled. Active shakes stopped.",
+  "cameramanager.status": "Camera shake: %s | intensity: %s%% | reduce motion: %s",
+  "cameramanager.state_on": "on",
+  "cameramanager.state_off": "off",
+  "cameramanager.intensity_set": "Camera shake intensity set to %s%%.",
+  "cameramanager.reduce_motion_set": "Reduce motion is now %s."
+}
