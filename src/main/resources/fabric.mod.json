@@ -3,7 +3,7 @@
   "id": "cameramanager",
   "version": "${version}",
   "name": "CameraManager",
-  "description": "Client side of the CameraManagerPlugin: camera shake controlled by the server.",
+  "description": "Client side of the CameraManagerPlugin: camera shake, move and tilt effects controlled by the server.",
   "authors": ["DVMN2"],
   "contact": {},
   "license": "All-Rights-Reserved",

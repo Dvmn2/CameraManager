@@ -1,9 +1,10 @@
 {
-  "cameramanager.enabled": "Camera shake enabled.",
-  "cameramanager.disabled": "Camera shake disabled. Active shakes stopped.",
-  "cameramanager.status": "Camera shake: %s | intensity: %s%% | reduce motion: %s",
+  "cameramanager.enabled": "Camera effects enabled.",
+  "cameramanager.disabled": "Camera effects disabled. Active effects stopped.",
+  "cameramanager.stopped": "Active camera effects stopped.",
+  "cameramanager.status": "Camera effects: %s | intensity: %s%% | reduce motion: %s",
   "cameramanager.state_on": "on",
   "cameramanager.state_off": "off",
-  "cameramanager.intensity_set": "Camera shake intensity set to %s%%.",
+  "cameramanager.intensity_set": "Camera effect intensity set to %s%%.",
   "cameramanager.reduce_motion_set": "Reduce motion is now %s."
 }

@@ -1,9 +1,10 @@
 {
-  "cameramanager.enabled": "Тряска камеры включена.",
-  "cameramanager.disabled": "Тряска камеры отключена. Активные тряски остановлены.",
-  "cameramanager.status": "Тряска камеры: %s | интенсивность: %s%% | сниженное движение: %s",
+  "cameramanager.enabled": "Эффекты камеры включены.",
+  "cameramanager.disabled": "Эффекты камеры отключены. Активные эффекты остановлены.",
+  "cameramanager.stopped": "Активные эффекты камеры остановлены.",
+  "cameramanager.status": "Эффекты камеры: %s | интенсивность: %s%% | сниженное движение: %s",
   "cameramanager.state_on": "вкл",
   "cameramanager.state_off": "выкл",
-  "cameramanager.intensity_set": "Интенсивность тряски камеры: %s%%.",
+  "cameramanager.intensity_set": "Интенсивность эффектов камеры: %s%%.",
   "cameramanager.reduce_motion_set": "Сниженное движение: %s."
 }

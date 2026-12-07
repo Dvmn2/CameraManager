@@ -5,16 +5,17 @@ import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.arguments.BoolArgumentType;
 import com.mojang.brigadier.arguments.IntegerArgumentType;
 import com.mojang.brigadier.context.CommandContext;
-import net.dvmn2.cameramanager.client.shake.ShakeController;
+import net.dvmn2.cameramanager.client.effect.EffectController;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandManager;
 import net.fabricmc.fabric.api.client.command.v2.FabricClientCommandSource;
 import net.minecraft.text.Text;
 
 /**
- * Client-side commands that let the player control the effect regardless of the server.
+ * Client-side commands that let the player control camera effects regardless of the server.
  * <pre>
  * /cameraclient off
  * /cameraclient on
+ * /cameraclient stop
  * /cameraclient status
  * /cameraclient intensity &lt;percent&gt;
  * /cameraclient reduce-motion &lt;enabled&gt;
@@ -38,6 +39,8 @@ public final class CameraManagerCommand {
                         .executes(ctx -> setEnabled(ctx, false)))
                 .then(ClientCommandManager.literal("on")
                         .executes(ctx -> setEnabled(ctx, true)))
+                .then(ClientCommandManager.literal("stop")
+                        .executes(CameraManagerCommand::stop))
                 .then(ClientCommandManager.literal("status")
                         .executes(CameraManagerCommand::status))
                 .then(ClientCommandManager.literal("intensity")
@@ -53,10 +56,16 @@ public final class CameraManagerCommand {
         config.enabled = enabled;
         config.save();
         if (!enabled) {
-            ShakeController.stopAll();
+            EffectController.stopAll();
         }
         ctx.getSource().sendFeedback(Text.translatable(
                 enabled ? "cameramanager.enabled" : "cameramanager.disabled"));
+        return Command.SINGLE_SUCCESS;
+    }
+
+    private static int stop(CommandContext<FabricClientCommandSource> ctx) {
+        EffectController.stopAll();
+        ctx.getSource().sendFeedback(Text.translatable("cameramanager.stopped"));
         return Command.SINGLE_SUCCESS;
     }
 

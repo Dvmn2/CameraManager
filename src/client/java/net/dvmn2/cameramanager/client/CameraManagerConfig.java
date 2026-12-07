@@ -29,13 +29,13 @@ public final class CameraManagerConfig {
 
     private static CameraManagerConfig instance;
 
-    /** Master switch: when false, all shake requests from servers are ignored. */
+    /** Master switch: when false, all camera effect requests from servers and mods are ignored. */
     public boolean enabled = true;
 
-    /** Intensity multiplier applied to every shake, 0.0..1.0. */
+    /** Intensity multiplier applied to every effect, 0.0..1.0. */
     public float intensity = 1.0f;
 
-    /** When true, position shake is removed and the rotation swing is strongly limited. */
+    /** When true, roll and position movement are removed, the yaw and pitch swing is strongly limited, and effects are slow and smooth. */
     public boolean reduceMotion = false;
 
     /** Returns the loaded configuration, reading the file on first use. */
